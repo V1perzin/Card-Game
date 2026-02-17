@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Nova Carta</title>
+</head>
+<body>
+    <h1>Adicionar Carta</h1>
+
+    <form action="/new" method="POST">
+        <input type="text" name="name" placeholder="Nome da carta" required><br>
+        <input type="text" name="game" placeholder="Jogo" required><br>
+        <input type="text" name="rarity" placeholder="Raridade" required><br>
+        <input type="number" step="0.01" name="price" placeholder="Preço" required><br>
+        <button type="submit">Salvar</button>
+    </form>
+
+    <a href="/">Voltar</a>
+</body>
+</html>

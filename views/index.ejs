@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Card Store</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <h1>Lista de Cartas</h1>
+    <a href="/new">Adicionar Carta</a>
+
+    <div class="cards">
+        <% cards.forEach(card => { %>
+            <div class="card">
+                <h2><%= card.name %></h2>
+                <p>Jogo: <%= card.game %></p>
+                <p>Raridade: <%= card.rarity %></p>
+                <p>Preço: R$ <%= card.price %></p>
+            </div>
+        <% }) %>
+    </div>
+</body>
+</html>
